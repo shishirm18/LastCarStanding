@@ -15,7 +15,63 @@ if not KEY:
  if not keyfile.exists(): keyfile.write_text(secrets.token_urlsafe(24)); keyfile.chmod(0o600)
  KEY=keyfile.read_text().strip()
 if len(KEY)<16: raise ValueError('ADMIN_KEY must be at least 16 characters')
-VEHICLES=[('Jeep','Wrangler','suv'),('Jeep','Gladiator','truck'),('Jeep','Grand Cherokee','suv'),('Jeep','Compass','suv'),('Jeep','Cherokee','suv'),('RAM','1500','truck'),('RAM','2500','truck'),('RAM','3500','truck'),('RAM','ProMaster','van'),('RAM','ProMaster City','van'),('Dodge','Charger','sedan'),('Dodge','Challenger','sedan'),('Dodge','Durango','suv'),('Dodge','Hornet','suv'),('Dodge','Journey','suv'),('Chrysler','Pacifica','van'),('Chrysler','300','sedan'),('Chrysler','Voyager','van'),('Chrysler','200','sedan'),('Chrysler','Town & Country','van'),('Alfa Romeo','Stelvio','suv'),('Alfa Romeo','Giulia','sedan'),('Alfa Romeo','Tonale','suv'),('Alfa Romeo','Giulietta','sedan'),('Alfa Romeo','4C','sedan'),('Ford','F-150','truck'),('Ford','Mustang','sedan'),('Toyota','Camry','sedan'),('Toyota','RAV4','suv'),('Honda','Civic','sedan'),('Chevrolet','Silverado','truck'),('Hyundai','Tucson','suv'),('Nissan','Rogue','suv')]
+VEHICLES = [
+    # Jeep
+    ('Jeep', 'Wrangler', 'suv'),
+    ('Jeep', 'Gladiator', 'truck'),
+    ('Jeep', 'Grand Cherokee', 'suv'),
+    ('Jeep', 'Compass', 'suv'),
+    ('Jeep', 'Cherokee', 'suv'),
+
+    # RAM
+    ('RAM', '1500 Classic 5.7L HEMI V8', 'truck'),
+    ('RAM', '1500 TRX 6.2L Supercharged', 'truck'),
+    ('RAM', '1500 RHO 3.0L Hurricane', 'truck'),
+    ('RAM', '2500', 'truck'),
+    ('RAM', '3500', 'truck'),
+    ('RAM', 'ProMaster', 'van'),
+
+    # Dodge
+    ('Dodge', 'Charger Scat Pack', 'sedan'),
+    ('Dodge', 'Charger Daytona', 'sedan'),
+    ('Dodge', 'Challenger', 'sedan'),
+    ('Dodge', 'Durango', 'suv'),
+    ('Dodge', 'Hornet', 'suv'),
+    ('Dodge', 'Journey', 'suv'),
+
+    # Chrysler
+    ('Chrysler', 'Pacifica', 'van'),
+    ('Chrysler', '300', 'sedan'),
+    ('Chrysler', 'Voyager', 'van'),
+    ('Chrysler', '200', 'sedan'),
+
+    # Alfa Romeo
+    ('Alfa Romeo', 'Stelvio', 'suv'),
+    ('Alfa Romeo', 'Giulia', 'sedan'),
+    ('Alfa Romeo', 'Tonale', 'suv'),
+    ('Alfa Romeo', 'Giulietta', 'sedan'),
+
+    # Ford
+    ('Ford', 'F-150', 'truck'),
+    ('Ford', 'Mustang', 'sedan'),
+
+    # Toyota
+    ('Toyota', 'Camry', 'sedan'),
+    ('Toyota', 'RAV4', 'suv'),
+
+    # Honda
+    ('Honda', 'Civic', 'sedan'),
+
+    # Chevrolet
+    ('Chevrolet', 'Silverado', 'truck'),
+
+    # Hyundai
+    ('Hyundai', 'Tucson', 'suv'),
+
+    # Nissan
+    ('Nissan', 'Rogue', 'suv'),
+
+]
 # Historical and current models are game labels, not a current sales catalogue.
 RNG=secrets.SystemRandom()
 def connect():

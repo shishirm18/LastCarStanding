@@ -1,4 +1,4 @@
-THE LAST CAR STANDING | FINAL EVENT EDITION V3.0
+THE LAST CAR STANDING | FINAL EVENT EDITION V4.0
 
 Windows local trial (fresh database; does not import the 10-person pilot):
 1. Extract the ZIP, open the folder and type cmd in File Explorer's address bar.
@@ -35,3 +35,5 @@ EVENT REHEARSAL AND RESET
 6. Verify 0 registrations. Leave registration closed overnight.
 7. On event day click Open registration. Test participants can register again with the same email. Close registration when ready to start the manual game. Export final CSV.
 Controls and event generation persist across restarts. Reset is not a secure erasure of backups or database remnants.
+
+V4 UPDATE: Approved participant theme, embedded optimized banner artwork, revised 33-model catalogue. Existing databases store model indices. CLOSE and RESET V3 registrations before deploying V4; do not migrate active registrations. Same environment variables, domain and volume. Admin interface unchanged.

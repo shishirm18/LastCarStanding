@@ -1,0 +1,3 @@
+520 registration attempts, 100 worker threads: {200: 500, 409: 20} in 0.96s
+PASS: capacity, duplicate email, retry, validation, privacy, QR, CSV, 33 models, exact 75% allocation
+PASS: authenticated controls, close, confirmation, reset, stale requests, old sessions, same email reuse, IDs, restart persistence
